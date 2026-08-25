@@ -1,0 +1,50 @@
+body{
+     background: linear-gradient(to left, rgb(25, 72, 123),  rgb(182, 204, 207));
+}
+
+.op .box{
+    background-color: rgb(182, 204, 207);
+    border-radius: 15px;
+    width: 345px;
+    height: 440px;
+    margin-left: 0px;
+    margin-top: 100px;
+    box-shadow: 0 12px 12px rgb(0,0,0,0.3);
+}
+
+.op{
+    background-color: blue;
+    border-radius: 15px;
+    width: 345px;
+    margin-left: 610px;
+    margin-top: 55px;
+    height: 450PX;
+}
+
+.op .box h2{
+    font-family: 'Franklin Gothic Medium';
+    padding-top: 25px;
+    text-align: center;
+    font-size: xx-large;
+    text-shadow: 0 12px 12px rgb(0,0,0,0.3);
+    color: blue;
+}
+
+.op .box label{
+    padding-left: 120px;
+}
+
+.op .box input{
+    margin-left: 54px;
+    width: 230px;
+}
+
+.op .box button{
+    margin-left: 136px;
+    margin-top: 20px;   
+    background-color: white;
+    color: white;
+    height: 30px;
+    width: 100px;
+    font-size: 19px;
+}

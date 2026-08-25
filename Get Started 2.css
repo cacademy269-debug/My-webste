@@ -1,0 +1,226 @@
+*{
+    margin-left: 10px;
+}
+
+body{
+     background: linear-gradient(to left, rgb(67, 130, 9),  rgb(40, 94, 11));
+}
+
+button{
+    width: 100px;
+    height: 35px;
+    background-color: white;
+    color: black;
+    margin-left: 1350px;
+    margin-top: 0px;
+    border-radius: 12px;
+    position: absolute;
+    top: 10px;
+}
+
+h3{
+    font-size: xx-large;
+    color: white;
+}
+
+hr{
+    background-color: black;
+}
+
+.op button{
+    width: 150px;
+    height: 25px;
+    background-color: rgb(185, 172, 172);
+    color: rgb(38, 4, 140);
+    margin-left: 0px;
+    margin-top: 140px;
+    border-radius: 15px;
+    
+}
+
+h2{
+    font-size: 70px;
+    font-family: Arial;
+    margin-top: 150px;
+}
+
+h4{
+    font-size: 70px;
+    font-family: Arial;
+    top: 30%;
+    position: absolute;
+    color: white;
+}
+
+p{
+    margin-top: 90px;
+    font-family:  'Arial Narrow Bold';
+    gap: 10px;
+    font-size: larger;
+
+}
+
+.ope button{
+    background-color: white;
+    color: black;
+    width: 150px;
+    height: 30px;
+    margin-left: 0px;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+}
+
+.opy button{
+    background-color: transparent;
+    color: white;
+    width: 150px;
+    height: 30px;
+    margin-left: 0px;
+    border-radius: 5px;
+    position: absolute;
+    top: 65%;
+    left: 15%;
+}
+
+H5{
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    font-size: larger;
+}
+
+h1{
+    font-family: Arial;
+    text-align: center;
+}
+
+.box{
+    width: 400px;
+    height: 450px;
+    background-color: green;
+    box-shadow: 0 15px 15px rgb(0,0,0,0.5);
+    border-radius: 15px;
+    outline: 4px solid rgb(8, 239, 8);
+    margin-left: 640px;
+}
+
+.box .oo{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 9px;
+    margin-left: 30px;
+    position: absolute;
+    top:90%;
+}
+
+.box .oo{
+    font-size: 35px;
+    text-align: center;
+
+}
+
+.box h6{
+    font-size: xx-large;
+    margin-top: 20px;
+    position: absolute;
+    top: 96%;
+    font-family: Arial;
+    color: white;
+}
+
+.box p{
+    color: white;
+    position: absolute;
+    top: 93%;
+}
+
+.box .kc{
+    width: 93px;
+    height: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 15px 15px rgb(0,0,0,0.3);
+    position: absolute;
+    top: 120%;
+}
+
+.box .kc p{
+    color: black;
+    position: absolute;
+    left: 15%;
+    top: -358%;
+    font-family: Times;
+    font-size: 20px;
+}
+
+.box .ky{
+    width: 90px;
+    height: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 15px 15px rgb(0,0,0,0.3);
+    position: absolute;
+    top: 120%;
+    left: 45%;
+}
+
+.box .ky p{
+    color: black;
+    position: absolute;
+    left: 7%;
+    top: -358%;
+    font-family: Times;
+    font-size: 20px;
+}
+
+.box .kh{
+    width: 97px;
+    height: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 15px 15px rgb(0,0,0,0.3);
+    position: absolute;
+    top: 120%;
+    left: 51%;
+}
+
+.box .kh p{
+    color: black;
+    position: absolute;
+    left: -5%;
+    top: -358%;
+    font-family: Times;
+    font-size: 19px;
+}
+
+.box .kp{
+    width: 80px;
+    height: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 15px 15px rgb(0,0,0,0.3);
+    position: absolute;
+    top: 120%;
+    left: 57%;
+}
+
+.box .kp p{
+    color: black;
+    position: absolute;
+    left: 8%;
+    top: -358%;
+    font-family: Times;
+    font-size: 19px;
+}
+
+.box .ui p{
+    color: white;
+    font-size: larger;
+    position: absolute;
+    top: 120%;
+
+}
+
+

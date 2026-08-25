@@ -1,0 +1,87 @@
+.navbar{
+    justify-content: space-around;
+    display: flex;
+    background-color: white;    height: 90px;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-size: x-large;
+    padding-left: 0px;
+    box-shadow: 200%;
+    width: 100%;
+    margin-bottom: 40px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    font-family:  'Arial';
+    padding-top: 25px;
+}
+
+.navbar a{
+    border: none;
+    text-decoration: none;
+    color: white;
+}
+
+img{
+    width: 105%;
+    height: 900px;
+}
+
+h1{
+    position: absolute;
+    bottom: 60px;
+    left: 0;
+    background: transparent;
+    padding-left: 20px;
+    padding-bottom: 300px;
+    font-size: 100px;
+    font-family: Arial;
+    color: white;
+}
+
+p{
+    position: absolute;
+    bottom: 95px;
+    left: 0;
+    background: transparent;
+    color: white;
+    padding-left: 20px;
+    font-size: x-large;
+    padding-bottom: 220px;
+    font-family: Arial;
+}
+
+button{
+    position: absolute;
+    bottom: 300px;
+    left: 0;
+    background: transparent;
+    color: black;
+    margin-left: 20px;
+    background-color: yellowgreen;
+    width: 135px;
+    height: 30px;
+    border-radius: 15px;
+}
+
+.op img{
+    position: absolute;
+    width: 500px;
+    background: transparent;
+    height: 500px;
+    left: 50px;
+    bottom: 300px;
+    margin-left: 1300px;
+    border-radius: 15px;
+}
+
+input{
+    border-radius: 15PX;
+    position: absolute;
+    width: 150px;
+    margin-left: 50px;
+    background: transparent;
+}

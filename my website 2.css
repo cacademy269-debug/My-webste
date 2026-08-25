@@ -1,0 +1,86 @@
+body{
+     background: linear-gradient(to left, rgb(25, 72, 123),  rgb(182, 204, 207));
+}
+
+header{
+    background-color: rgb(132, 0, 255);
+    height: 90px;
+    text-align: center;
+    font-size: xx-large;
+    color: aqua;
+    font-family: 'Franklin Gothic Medium';
+}
+
+.op{
+    background-color: blue;
+    border-radius: 15px;
+    width: 345px;
+    margin-left: 610px;
+    margin-top: 55px;
+    height: 450PX;
+   
+}
+
+.op .box{
+    background-color: rgb(182, 204, 207);
+    border-radius: 15px;
+    width: 345px;
+    height: 440px;
+    margin-left: 0;
+    margin-top: 65px;
+    box-shadow: 0 12px 12px rgb(0,0,0,0.3);
+    
+}
+
+.op .box h2{
+
+    font-family: 'Franklin Gothic Medium';
+    padding-top: 35px;
+    text-align: center;
+    font-size: 45px;
+    text-shadow: 0 12px 12px rgb(0,0,0,0.3);
+    color: blue;
+}
+
+.op .box label{
+    font-size: 20px;
+    padding-left: 20px;
+    color: blue;
+}
+
+.op .box input{
+    width: 230px;
+    height: 30px;
+    margin-left: 20px;
+}
+
+.op .box p{
+    padding-left: 55px;
+    padding-top: 50px;
+    font-size: larger;
+    border: none;
+}
+
+.op .box button{
+    margin-left: 136px;
+    margin-top: 30px;   
+    height: 30px;
+    width: 100px;
+    font-size: 19px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: white;
+}
+
+.ol{
+    width: 1500px;
+    height: 70px;
+    background-color: rgb(42, 0, 104);
+}
+
+.ol marquee{
+    padding-top: 25px;
+    color: white;
+    font-family: Arial;
+}

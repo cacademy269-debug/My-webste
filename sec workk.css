@@ -1,0 +1,82 @@
+body {
+    background-image: url(Gemini_Generated_Image_scbgx7scbgx7scbg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: x-large;
+    margin-right: 100px;
+    margin-top: 25px;
+}
+
+.navbar a{
+    text-decoration: none;
+    border: none;
+    color: white;
+    justify-content: space-evenly;
+}
+
+.navbar .Logo{
+    gap: 80px;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    margin-left: 0%;
+}
+
+.navbar .Logo a{
+    text-decoration: none;
+    border: none;
+    color: white;
+}
+
+button{
+    background-color: white;
+}
+
+.opezy{
+    border-radius: none;
+    background-color: blue;
+    width: 40px;
+    height: 100px;
+    transform: translate(900%, 200%);
+}
+
+h4{
+    color: white;
+    padding-left: 365px;
+    font-family: Arial;
+    padding-top: 70px;
+    position: absolute;
+    font-size: 20px;
+}
+
+h1{
+    color: white;
+    padding-left: 365px;
+    padding-top: 50px;
+    position: absolute;
+    font-family: 'Franklin Gothic Medium';
+    font-size: 80px;
+}
+
+.ope{
+    background-color: white;
+    width: 10px;
+    height: 50px;
+    transform: translate(3620%, 400%);
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+p{
+    color: white;
+    padding-left: 380px;
+    padding-top: 140px;
+    font-family: Arial;
+    
+}
